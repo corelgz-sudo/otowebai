@@ -800,3 +800,5 @@
 {"level":30,"time":"2025-09-27T07:18:53.422Z","ip":"145.79.10.230","email":"tester@example.com","msg":"lead processed"}
 {"level":30,"time":"2025-09-27T07:38:28.185Z","messageId":"<17eba022-a181-c8df-46cb-82601bbfff75@gmail.com>","msg":"lead email sent"}
 {"level":30,"time":"2025-09-27T07:38:28.875Z","ip":"145.79.10.230","email":"smoke@example.com","msg":"lead processed"}
+{"level":30,"time":"2025-09-27T08:36:38.311Z","messageId":"<0965c5a8-2005-055f-1503-f418d431799e@gmail.com>","msg":"lead email sent"}
+{"level":30,"time":"2025-09-27T08:36:39.134Z","ip":"145.79.10.230","email":"r@ex.com","msg":"lead processed"}
