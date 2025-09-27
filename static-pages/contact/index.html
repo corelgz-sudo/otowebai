@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Contact — OtowebAI</title>
+<style>body{font-family:system-ui;margin:40px auto;max-width:840px;padding:0 20px} input,textarea{width:100%;padding:10px;border:1px solid #ddd;border-radius:8px} label{display:block;margin-top:14px} .row{display:grid;grid-template-columns:1fr 1fr;gap:12px} .btn{display:inline-block;background:#111;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;margin-top:14px}</style>
+<h1>Kontak</h1>
+<p>Isi form singkat ini untuk minta penawaran. Atau WA langsung:
+  <a href="https://wa.me/6281234567890?text=Halo%20OtowebAI%2C%20saya%20ingin%20demo." target="_blank">+62 812-3456-7890</a></p>
+<form action="https://wa.me/6281234567890" method="get" onsubmit="const n=name.value||'-';const b=biz.value||'-';const e=email.value||'-';const p=phone.value||'-';const m=msg.value||'-';this.action='https://wa.me/6281234567890?text='+encodeURIComponent(`Halo OtowebAI, saya ${n} dari ${b}. Email: ${e}, Telp: ${p}. Pesan: ${m} (utm_source=otowebai)`);">
+  <div class="row">
+    <label>Nama<input id="name" required></label>
+    <label>Perusahaan/Usaha<input id="biz"></label>
+  </div>
+  <div class="row">
+    <label>Email<input id="email" type="email"></label>
+    <label>Telepon/WA<input id="phone"></label>
+  </div>
+  <label>Kebutuhan/Deskripsi<textarea id="msg" rows="4" placeholder="Contoh: landing + form booking ServisAC"></textarea></label>
+  <button class="btn" type="submit">Kirim via WhatsApp</button>
+</form>
+<p style="margin-top:20px;opacity:.7">Versi cepat (statis). Nanti diganti ke /api/lead → Email + Google Sheet + WA.</p>
