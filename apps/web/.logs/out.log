@@ -798,3 +798,5 @@
  ✓ Ready in 491ms
 {"level":30,"time":"2025-09-27T07:18:52.387Z","messageId":"<954fadb0-3ee7-239f-b5c8-565070c14a12@gmail.com>","msg":"lead email sent"}
 {"level":30,"time":"2025-09-27T07:18:53.422Z","ip":"145.79.10.230","email":"tester@example.com","msg":"lead processed"}
+{"level":30,"time":"2025-09-27T07:38:28.185Z","messageId":"<17eba022-a181-c8df-46cb-82601bbfff75@gmail.com>","msg":"lead email sent"}
+{"level":30,"time":"2025-09-27T07:38:28.875Z","ip":"145.79.10.230","email":"smoke@example.com","msg":"lead processed"}
